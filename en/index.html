@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A pocket-sized arcade. · Nookable</title>
-<meta name="description" content="Send a pinball flying, hop across the river or turn over the last matching pair. Explore fifteen mini-games, even when you’re offline.">
+<title>Nookable · Step into the arcade.</title>
+<meta name="description" content="Save a pinball, find a firefly or shatter that last brick. Pick from fifteen games for iPhone and iPad.">
 <link rel="icon" href="../assets/icon.png">
 <link rel="stylesheet" href="../site.css">
 <link rel="alternate" hreflang="fr" href="https://xerxex52.github.io/Nookable/">
@@ -32,50 +32,152 @@
 </details>
 </nav>
 </header>
-<main>
-<section class="hero">
+<main class="arcade-home">
+<section class="entrance">
+<img class="room-scene" src="../assets/arcade.jpg" fetchpriority="high" width="1350" height="760" alt="">
+<div class="invitation">
+<p class="platform">iPhone · iPad</p>
+<h1>Step into the arcade.</h1>
+<p class="lead">Save a pinball, find a firefly or shatter that last brick. Pick from fifteen games for iPhone and iPad.</p>
+<div class="actions">
+<a class="action" href="#games">Explore all 15 games</a>
+<a class="quiet" data-demo-link hidden href="#table">Try the memory game</a>
+</div>
+</div>
+</section>
+<section class="collection" id="games">
+<h2>On the arcade floor</h2>
+<div class="shelves">
+<article class="shelf">
+<img src="../assets/breakout.jpg" loading="lazy" width="760" height="500" alt="">
 <div>
-<p class="kicker">iPhone and iPad</p>
-<h1>A pocket-sized arcade.</h1>
-<p class="intro">Send a pinball flying, hop across the river or turn over the last matching pair. Explore fifteen mini-games, even when you’re offline.</p>
-<a class="action" href="#games">Explore the games</a>
+<h3>Quick reflexes</h3>
+<details>
+<summary>See the games <span aria-hidden="true">＋</span>
+</summary>
+<ul>
+<li>
+<h4>Neon Break</h4>
+<p>Shatter the wall of light.</p>
+</li>
+<li>
+<h4>Mini Pinball</h4>
+<p>Two flippers. Three balls. Beat your best.</p>
+</li>
+<li>
+<h4>Lane Dash</h4>
+<p>A coastal road trip. One, three or five minutes.</p>
+</li>
+<li>
+<h4>Star Snake</h4>
+<p>Eat stars. Don&#x27;t bite yourself.</p>
+</li>
+<li>
+<h4>Bubbles</h4>
+<p>Wait, aim, pop. Keep the streak alive.</p>
+</li>
+</ul>
+</details>
 </div>
-<img src="../assets/arcade.jpg" width="1350" height="760" alt="">
-</section>
-<section class="gallery" id="games">
-<h2>Inside the arcade</h2>
-<div class="shots">
-<a href="../assets/en-02.jpg">
-<img loading="lazy" src="../assets/en-02.jpg" width="341" height="740" alt="Neon Break">
-</a>
-<a href="../assets/en-03.jpg">
-<img loading="lazy" src="../assets/en-03.jpg" width="341" height="740" alt="Pinball">
-</a>
-<a href="../assets/en-04.jpg">
-<img loading="lazy" src="../assets/en-04.jpg" width="341" height="740" alt="Space battle">
-</a>
-<a href="../assets/en-05.jpg">
-<img loading="lazy" src="../assets/en-05.jpg" width="341" height="740" alt="Memory Pairs">
-</a>
-<a href="../assets/en-06.jpg">
-<img loading="lazy" src="../assets/en-06.jpg" width="341" height="740" alt="River crossing">
-</a>
-<a href="../assets/en-07.jpg">
-<img loading="lazy" src="../assets/en-07.jpg" width="341" height="740" alt="Quiz">
-</a>
+</article>
+<article class="shelf">
+<img src="../assets/cave.jpg" loading="lazy" width="760" height="500" alt="">
+<div>
+<h3>Exploration</h3>
+<details>
+<summary>See the games <span aria-hidden="true">＋</span>
+</summary>
+<ul>
+<li>
+<h4>The crystal mine</h4>
+<p>Dig, grab gems, dodge falling rocks.</p>
+</li>
+<li>
+<h4>Fireflies</h4>
+<p>Gather the light. Avoid the cats.</p>
+</li>
+<li>
+<h4>The Great Crossing</h4>
+<p>A little frog. A big adventure across the river.</p>
+</li>
+<li>
+<h4>Cosmic Drift</h4>
+<p>Reclaim the machines. Reawaken the World Forge.</p>
+</li>
+<li>
+<h4>Marble Garden</h4>
+<p>Tilt the garden, roll the marble into the glow.</p>
+</li>
+</ul>
+</details>
+</div>
+</article>
+<article class="shelf">
+<img src="../assets/quiz.jpg" loading="lazy" width="760" height="500" alt="">
+<div>
+<h3>Brain teasers</h3>
+<details>
+<summary>See the games <span aria-hidden="true">＋</span>
+</summary>
+<ul>
+<li>
+<h4>Memory Pairs</h4>
+<p>Flip cards. Match every pair.</p>
+</li>
+<li>
+<h4>Odd One Out</h4>
+<p>Three belong together. One doesn&#x27;t.</p>
+</li>
+<li>
+<h4>The Big Quiz</h4>
+<p>Culture, curiosity and discoveries</p>
+</li>
+<li>
+<h4>Would You Rather</h4>
+<p>Two strange choices. Zero stakes.</p>
+</li>
+<li>
+<h4>Tap at 5.00</h4>
+<p>Stop a hidden timer at exactly five seconds.</p>
+</li>
+</ul>
+</details>
+</div>
+</article>
 </div>
 </section>
-<div class="offers">
+<section id="table" class="table-demo" hidden data-labels="[&quot;Shuffle and play again&quot;, &quot;Pairs found&quot;, &quot;You found all three pairs!&quot;, &quot;Card&quot;, &quot;Camera&quot;, &quot;Guitar&quot;, &quot;Lantern&quot;]" data-assets="../assets/">
+<div class="table-copy">
+<p class="platform">At the card table</p>
+<h2>Find the three pairs.</h2>
+<p>Turn over two cards at a time. Each object has a twin. Play this little round right here in your browser.</p>
+</div>
+<div class="playing-area">
+<div class="deck">
+</div>
+<div class="controls">
+<output aria-live="polite">
+</output>
+<button class="restart" type="button">Shuffle and play again</button>
+</div>
+</div>
+</section>
+<section class="admission">
+<h2>Playing Nookable</h2>
+<div class="tickets">
 <article>
-<h2>Three games to play freely</h2>
+<h3>Three games to play freely</h3>
 <p>Neon Break, Memory Pairs and Odd One Out are free, including all their challenges. Play them as often as you like.</p>
 </article>
 <article>
-<h2>The complete collection</h2>
+<h3>The complete collection</h3>
 <p>One in-app purchase unlocks all fifteen games, their challenges and the full question collections. You’ll see the price in your currency before you confirm.</p>
 </article>
 </div>
+</section>
 </main>
+<script defer src="../table.js">
+</script>
 <footer>
 <span>Nookable</span>
 <nav>
